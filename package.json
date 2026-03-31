@@ -1,0 +1,23 @@
+{
+  "name": "responsive-check",
+  "version": "1.0.0",
+  "description": "Screenshot your website at multiple viewport sizes in one command",
+  "main": "dist/index.js",
+  "bin": {
+    "responsive-check": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["responsive", "screenshot", "viewport", "testing", "puppeteer"],
+  "author": "Zakaria Kone",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^24.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
